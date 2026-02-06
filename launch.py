@@ -1,3 +1,7 @@
+# The two lines below are included to make the code run on my MacOS
+import multiprocessing as mp
+mp.set_start_method("fork", force=True)
+
 from configparser import ConfigParser
 from argparse import ArgumentParser
 
